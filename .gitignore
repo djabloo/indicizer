@@ -1,0 +1,25 @@
+# Credentials
+.env
+
+# Data directory (PDFs, images, markdown, TOC, translations, index)
+data/
+context/
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

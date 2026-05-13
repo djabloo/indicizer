@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+google-generativeai
+pypdf
+pypdfium2
+Pillow
+numpy
